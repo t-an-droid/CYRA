@@ -1,0 +1,5 @@
+setting,dim,auc,share_high,majority_acc,true_std,pred_std,std_ratio
+DEAM->PMEmo,valence,0.875,0.733,0.733,0.162,0.082,0.507
+DEAM->PMEmo,arousal,0.893,0.754,0.754,0.185,0.084,0.453
+PMEmo->DEAM,valence,0.824,0.492,0.508,0.147,0.119,0.812
+PMEmo->DEAM,arousal,0.88,0.486,0.514,0.16,0.177,1.102

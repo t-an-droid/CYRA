@@ -1,0 +1,9 @@
+setting,dim,acc,bal_acc
+DEAM -> PMEmo,valence,0.823,0.76
+DEAM -> PMEmo,arousal,0.846,0.759
+PMEmo -> DEAM,valence,0.739,0.74
+PMEmo -> DEAM,arousal,0.797,0.797
+DEAM (CV),valence,0.782,0.782
+DEAM (CV),arousal,0.831,0.83
+PMEmo (CV),valence,0.863,0.815
+PMEmo (CV),arousal,0.87,0.824

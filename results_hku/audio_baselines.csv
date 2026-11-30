@@ -1,0 +1,9 @@
+target,model,r,rho,rmse,ccc
+valence,audio only,0.218,0.191,0.218,0.127
+valence,listener mean only,0.291,0.286,0.213,0.191
+valence,audio + listener offset,0.368,0.353,0.207,0.262
+arousal,audio only,0.585,0.59,0.18,0.495
+arousal,listener mean only,0.279,0.273,0.214,0.184
+arousal,audio + listener offset,0.647,0.649,0.169,0.574
+valence,single-rater agreement benchmark,0.301,0.258,,
+arousal,single-rater agreement benchmark,0.53,0.541,,

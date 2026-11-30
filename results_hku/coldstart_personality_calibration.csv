@@ -1,0 +1,25 @@
+target,k,model,r,rmse
+valence,0,audio,0.174,0.222
+valence,0,audio+personality,0.159,0.224
+valence,0,audio+k-shot calibration,0.174,0.222
+valence,5,audio,0.17,0.223
+valence,5,audio+personality,0.154,0.224
+valence,5,audio+k-shot calibration,0.302,0.214
+valence,10,audio,0.166,0.223
+valence,10,audio+personality,0.151,0.225
+valence,10,audio+k-shot calibration,0.323,0.212
+valence,20,audio,0.138,0.23
+valence,20,audio+personality,0.127,0.231
+valence,20,audio+k-shot calibration,0.373,0.212
+arousal,0,audio,0.566,0.183
+arousal,0,audio+personality,0.558,0.184
+arousal,0,audio+k-shot calibration,0.566,0.183
+arousal,5,audio,0.569,0.182
+arousal,5,audio+personality,0.561,0.184
+arousal,5,audio+k-shot calibration,0.613,0.176
+arousal,10,audio,0.577,0.181
+arousal,10,audio+personality,0.569,0.183
+arousal,10,audio+k-shot calibration,0.633,0.172
+arousal,20,audio,0.588,0.181
+arousal,20,audio+personality,0.581,0.182
+arousal,20,audio+k-shot calibration,0.649,0.17

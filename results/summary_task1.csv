@@ -1,0 +1,17 @@
+model,train,test,dim,r,rho,rmse,ccc,r_lo,r_hi
+MERT+ridge,DEAM,PMEmo,valence,0.687,0.708,0.127,0.531,0.647,0.723
+MERT+ridge,DEAM,PMEmo,arousal,0.772,0.764,0.143,0.538,0.741,0.799
+MERT+ridge,PMEmo,DEAM,valence,0.61,0.622,0.123,0.585,0.582,0.636
+MERT+ridge,PMEmo,DEAM,arousal,0.713,0.725,0.128,0.71,0.69,0.737
+MERT+ridge,DEAM,DEAM (CV),valence,0.731,0.734,0.1,0.691,,
+MERT+ridge,DEAM,DEAM (CV),arousal,0.792,0.798,0.098,0.763,,
+MERT+ridge,PMEmo,PMEmo (CV),valence,0.788,0.782,0.1,0.766,,
+MERT+ridge,PMEmo,PMEmo (CV),arousal,0.854,0.854,0.096,0.842,,
+handcrafted+ridge,DEAM,PMEmo,valence,0.592,0.618,0.134,0.413,0.539,0.639
+mean-predictor,DEAM,PMEmo,valence,,,0.195,0.0,,
+handcrafted+ridge,DEAM,PMEmo,arousal,0.7,0.684,0.148,0.456,0.662,0.734
+mean-predictor,DEAM,PMEmo,arousal,,,0.235,0.0,,
+handcrafted+ridge,PMEmo,DEAM,valence,0.507,0.511,0.131,0.45,0.471,0.538
+mean-predictor,PMEmo,DEAM,valence,,,0.183,0.0,,
+handcrafted+ridge,PMEmo,DEAM,arousal,0.603,0.629,0.186,0.52,0.571,0.637
+mean-predictor,PMEmo,DEAM,arousal,,,0.217,0.0,,
